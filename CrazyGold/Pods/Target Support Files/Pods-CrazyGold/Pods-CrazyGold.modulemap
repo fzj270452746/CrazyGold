@@ -1,0 +1,6 @@
+framework module Pods_CrazyGold {
+  umbrella header "Pods-CrazyGold-umbrella.h"
+
+  export *
+  module * { export * }
+}
