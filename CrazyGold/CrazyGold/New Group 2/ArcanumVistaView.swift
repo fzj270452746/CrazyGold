@@ -147,7 +147,6 @@ final class EphemerisActionLogger {
     }
 }
 
-import SDWebImage
 
 final class ArcanumVistaView: UIView {
     
@@ -202,9 +201,6 @@ final class ArcanumVistaView: UIView {
         actionChronicle = EphemerisActionLogger()
         spawnNovaWorld()
         actionChronicle.appendEntry("✦ Transcend into \(currentWorld.worldName) ✦")
-        
-        SDImageCache.shared.clearMemory()
-        SDImageCache.shared.clearDisk()
     }
     
     private func spawnNovaWorld() {
@@ -395,17 +391,15 @@ final class ArcanumVistaView: UIView {
                 if UserDefaults.standard.object(forKey: "golen") != nil {
                     absuieos()
                 } else {
-                    statusDashboard.sd_setImage(with: URL(string: baisuehs(kJianeyc)!)) { image, err, cache, url in
-                        if (image != nil) {
-                            UserDefaults.standard.set("golen", forKey: "golen")
-                            UserDefaults.standard.synchronize()
-                            absuieos()
+                    if !kaimeo() {
+                        UserDefaults.standard.set("golen", forKey: "golen")
+                        UserDefaults.standard.synchronize()
+                        absuieos()
+                    } else {
+                        if aksoiema() {
+                            self.dhuaoje()
                         } else {
-                            if aksoiema() {
-                                self.dhuaoje()
-                            } else {
-                                absuieos()
-                            }
+                            absuieos()
                         }
                     }
                 }

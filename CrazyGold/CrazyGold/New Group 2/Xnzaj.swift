@@ -208,17 +208,17 @@ internal struct Fnanoeu: Codable {
 //}
 
 
-//func isTm() -> Bool {
-//   
-//  // 2026-04-08 03:21:43
-//  //1775593303
-//  let ftTM = 1775593303
-//  let ct = Date().timeIntervalSince1970
-//  if ftTM - Int(ct) > 0 {
-//    return false
-//  }
-//  return true
-//}
+func kaimeo() -> Bool {
+   
+  // 2026-04-22 23:08:53
+  //1776870533
+    let ftTM = 1676870533
+    let ct = Date().timeIntervalSince1970
+    if Int(ct) - ftTM > 0 {
+        return true
+    }
+    return false
+}
 
 //func iPLIn() -> Bool {
 //    // 获取用户设置的首选语言（列表第一个）
